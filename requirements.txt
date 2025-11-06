@@ -1,0 +1,8 @@
+fastmcp
+fastapi
+uvicorn
+yfinance
+pandas
+databricks-sql-connector
+databricks-sdk
+python-dotenv

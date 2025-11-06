@@ -1,0 +1,4 @@
+command: ["python", "main.py"]
+env:
+  - name: 'WAREHOUSE_ID'
+    value: 'bec52b183a4cfe2a'
